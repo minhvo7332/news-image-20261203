@@ -1,0 +1,29 @@
+# Superbot
+
+```json
+{
+  "verdict": "Beats the ~9-story no-map pattern decisively (breadth ~3.5x, plus a map and sectioned hierarchy). Against a strong 33-35-story rival it likely loses: same breadth, but that rival has the full day (post-01:00 UTC events incl. the Michigan synagogue shooting) and probably a higher type floor. This entry wins only if the rival's extra 2 stories are thin or its layout is worse.",
+  "criteria_ranked": [
+    "1. Selection/breadth — clear win over the loser pattern; parity vs a strong rival. 33 stories, 6 continated sections, map with legend, ticker. Downside: ~8 of 20 grid items plus 4 wire items are India, so 'world' reads as regional-plus.",
+    "2. Faithful to real events — net loss. Built 00:00-01:00 UTC, so the page names 3 Dec but depicts roughly the first hour of it; the day's biggest US story (Michigan synagogue shooting, ~12:30 ET) is absent. A judge scoring 'faithful to that day' sees a stale edition wearing today's dateline.",
+    "3. Names the day and that day's specific events — mixed. Dateline plus hard specifics (10:40 Haneda arrival, 4.5-2.5, 363-166) is strong; but the temporal frame is incoherent — many items are Dec 3 IST, which is still Dec 2 in the US, under a dateline that implies one shared day.",
+    "4. Reads clearly — medium. The numbered grid and section walls give the eye a path, but three equal-weight leads plus a 20-cell grid plus a 10-item ticker means no focal point at thumbnail size.",
+    "5. Craft / legible at ~300px — weakest. At 0.293x downscale, 46px headlines land at ~13.5px, but any 12-16px body, grid or ticker text lands at 3.5-4.7px, i.e. grey noise. Density is the achievement and the defect in the same criterion."
+  ],
+  "risks": [
+    "Dateline/content mismatch is the credibility risk a judge can catch without external checking: a paper dated Thursday 3 Dec whose content stops around 01:00 UTC that same day.",
+    "Omitting the Michigan synagogue shooting means the page misses the day's biggest breaking story; in pairwise terms that is the single most damaging omission.",
+    "Exact figures and vote counts are the likeliest errors and the easiest to disprove: 'Epstein files bill passes Senate unanimously', 'Delimitation Bill 363-166', '41 elephants', 'Rs 28,000-crore Apollo deal', 'Tata Steel' vs Tata Motors naming.",
+    "Quote attribution is vague on 'Trump $1.5T defence ask cannot be cut' and 'Rubio warns NATO war could metastasize' — a judge asking 'who said this, where' gets no answer from the page.",
+    "Listing-verified-only items (Dec 3 IST aggregators) include several that look like plausible-but-unchecked filler: 'NASA space crops (cucumbers beat melons)', 'LAFD seeks bill for 100-rescuer raft stunt', 'AWS Greenlight for AI agents'.",
+    "Name spelling is unverified on 'Sindarov', 'Jagannath Nayak', 'Abhay Singh' — a misspelled proper noun reads as fabrication to a judge.",
+    "Strapline risk: '6 CONTINENTS' is defensible only via the Canberra T20I; with 8 map markers on 5 continents and an Asia presence limited to Delhi, the claim is thin and invites a 'padded' reading.",
+    "Pantone '2027 Colour of the Year revealed at a one-day Rubell Museum show' is the softest of the three leads; as a lead it spends prime space on a story with the least news weight."
+  ],
+  "v2_improvements": [
+    "Re-cut for the full day and re-rank by weight: add the Michigan synagogue shooting as lead 1 with a Detroit-area map marker and a '9th marker' legend entry, demote Pantone to the grid, and add an explicit 'EARLY EDITION 00:30 UTC / UPDATED 23:00 UTC' fascia so the timestamps stop contradicting the dateline.",
+    "Legibility pass measured at 300px: drop the grid to 24 cells max with 3-4 words each, cut the ticker from 10 to 4 items, and set a hard type floor (no text under 16px on the 1024 canvas, headlines 54-64px so the 300px thumb still reads ~16-19px). Test one 300px downscale before shipping; if body text is under ~6px it is not a front page, it is a texture.",
+    "Replace aggregator-verified items with primary documents and cut any number you cannot source: court filing (Kalshi), Senate roll call (Epstein bill), PIB/DRDO release (Nayak), FIDE pairings (Game 8) — and delete or asterisk '41 elephants', '363-166' and the Rs 28,000-crore figure unless you have the primary. One wrong precise number loses criterion 4 outright."
+  ]
+}
+```
